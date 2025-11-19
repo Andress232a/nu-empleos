@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UN Volunteers - Descripciones de Asignación</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="main-header">
+        <div class="header-content">
+            <div class="header-left">
+                <button class="menu-toggle" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <div class="logo">
+                    <div class="logo-icon">i</div>
+                    <span class="logo-text">UN VOLUNTEERS</span>
+                </div>
+            </div>
+            <div class="header-right">
+                <button class="btn-login">Iniciar sesión o registrarse</button>
+                <div class="language-selector">
+                    <button class="lang-btn" id="lang-btn">
+                        <span id="current-lang">Es</span>
+                        <span class="dropdown-arrow">▼</span>
+                    </button>
+                    <div class="lang-dropdown" id="lang-dropdown">
+                        <a href="#" data-lang="es" class="lang-option active">Español</a>
+                        <a href="#" data-lang="en" class="lang-option">English</a>
+                        <a href="#" data-lang="fr" class="lang-option">Français</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span>Somos inspiración</span>
+                    <span>en acción</span>
+                </h1>
+            </div>
+            <div class="hero-graphics">
+                <div class="graphic-shape shape-1">
+                    <div class="graphic-circle circle-red"></div>
+                </div>
+                <div class="graphic-shape shape-2">
+                    <div class="graphic-circle circle-teal"></div>
+                </div>
+                <div class="graphic-shape shape-3">
+                    <div class="graphic-circle circle-green"></div>
+                </div>
+                <div class="graphic-shape shape-4">
+                    <div class="graphic-circle circle-yellow"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="content-header">
+            <h2 class="section-title">Descripciones de Asignación</h2>
+            <div class="content-controls">
+                <div class="sort-selector">
+                    <span>Ordenar por Fecha de creación</span>
+                    <span class="dropdown-arrow">▼</span>
+                </div>
+                <div class="view-toggle">
+                    <button class="view-btn active" data-view="grid" aria-label="Vista de cuadrícula">⊞</button>
+                    <button class="view-btn" data-view="list" aria-label="Vista de lista">☰</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="stats-bar">
+            <div class="stat-item">
+                <span class="stat-number" id="total-empleos">0</span>
+                <span class="stat-label">Empleos Disponibles</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" id="empleos-hoy">0</span>
+                <span class="stat-label">Publicados Hoy</span>
+            </div>
+        </div>
+
+        <div class="search-container">
+            <input type="text" id="search-input" class="search-input" placeholder="Buscar por título, empresa o ubicación...">
+        </div>
+
+        <div id="empleos-container" class="empleos-grid">
+            <div class="loading">Cargando empleos...</div>
+        </div>
+
+        <div id="notification" class="notification"></div>
+    </main>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

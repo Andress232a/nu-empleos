@@ -1,0 +1,10 @@
+node_modules/
+empleos.db
+.env
+*.log
+.DS_Store
+
+
+
+
+

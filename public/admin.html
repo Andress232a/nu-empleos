@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - Publicar Empleos</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+    <div class="admin-container">
+        <header>
+            <h1>Panel de Administración</h1>
+            <p>Publicar nuevos empleos - Se reflejarán inmediatamente en la página "Nosotros"</p>
+        </header>
+
+        <div class="form-container">
+            <form id="empleo-form">
+                <div class="form-group">
+                    <label for="titulo">Título del Empleo *</label>
+                    <input type="text" id="titulo" name="titulo" required placeholder="Ej: Desarrollador Full Stack">
+                </div>
+
+                <div class="form-group">
+                    <label for="empresa">Empresa</label>
+                    <input type="text" id="empresa" name="empresa" placeholder="Ej: Tech Solutions S.A.">
+                </div>
+
+                <div class="form-group">
+                    <label for="descripcion">Descripción</label>
+                    <textarea id="descripcion" name="descripcion" rows="5" placeholder="Descripción detallada del puesto..."></textarea>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="ubicacion">Ubicación</label>
+                        <input type="text" id="ubicacion" name="ubicacion" placeholder="Ej: Madrid, España">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="salario">Salario</label>
+                        <input type="text" id="salario" name="salario" placeholder="Ej: 40.000 - 50.000 €">
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-submit">Publicar Empleo</button>
+            </form>
+        </div>
+
+        <div id="message" class="message"></div>
+
+        <div class="empleos-list">
+            <h2>Empleos Publicados</h2>
+            <div id="empleos-list-container"></div>
+        </div>
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+</html>
+
+
+
+
+
